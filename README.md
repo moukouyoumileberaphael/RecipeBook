@@ -84,13 +84,13 @@ Main components include:
 
 
 
-\- UI layer: Jetpack Compose screens and components.
+\- \*\*UI Layer:\*\* Jetpack Compose screens and components.
 
-\- Data layer: Room entities, DAOs and repositories.
+\- \*\*Data Layer:\*\* Room entities, DAOs and repositories.
 
-\- Authentication: User accounts and session management.
+\- \*\*Authentication:\*\* User accounts and session management.
 
-\- Online data: Integration with TheMealDB API.
+\- \*\*Online Data:\*\* Integration with TheMealDB API.
 
 
 
@@ -112,15 +112,9 @@ Main components include:
 
 2\. Open the project in Android Studio.
 
-
-
 3\. Allow Gradle to synchronize the project.
 
-
-
 4\. Connect an Android device or start an emulator.
-
-
 
 5\. Build and run the application.
 
@@ -143,6 +137,98 @@ The release application was also built and launched successfully during project 
 
 
 Online recipes are retrieved using \[TheMealDB](https://www.themealdb.com/).
+
+
+
+\## Screenshots
+
+
+
+The following screenshots demonstrate the main RecipeBook application screens and features.
+
+
+
+\### 1. Authentication
+
+
+
+!\[Login](screenshots/01-login.png)
+
+
+
+!\[Registration](screenshots/02-register.png)
+
+
+
+\### 2. Main Application
+
+
+
+!\[Home](screenshots/04-home.png)
+
+
+
+!\[My Recipes](screenshots/06-my-recipes.png)
+
+
+
+!\[Favorites](screenshots/08-favorites.png)
+
+
+
+!\[Explore](screenshots/09-explore.png)
+
+
+
+\### 3. Recipe Management
+
+
+
+!\[My Collections](screenshots/07-my-collections.png)
+
+
+
+!\[Create a Collection](screenshots/13-create-collection.png)
+
+
+
+!\[Create a Recipe](screenshots/14-create-recipe.png)
+
+
+
+\### 4. Recipe Details and Cooking
+
+
+
+!\[Pancakes Recipe Details](screenshots/12-pancakes-recipe-details.png)
+
+
+
+!\[Carrot Cake Recipe Details](screenshots/15-carrot-cake-recipe-details.png)
+
+
+
+!\[Ingredients Checklist](screenshots/16-ingredients-checklist.png)
+
+
+
+!\[Preparation Instructions](screenshots/17-preparation-instructions.png)
+
+
+
+\### 5. Themes and Offline Behavior
+
+
+
+!\[Light Theme Settings](screenshots/05-settings-light-theme.png)
+
+
+
+!\[Dark Theme Settings](screenshots/10-settings-dark-theme.png)
+
+
+
+!\[Explore While Offline](screenshots/11-explore-offline.png)
 
 
 
