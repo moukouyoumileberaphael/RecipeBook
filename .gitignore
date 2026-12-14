@@ -1,0 +1,17 @@
+.gradle/
+.idea/
+build/
+app/build/
+local.properties
+*.iml
+.externalNativeBuild/
+.cxx/
+captures/
+*.jks
+*.keystore
+keystore.properties
+**/build/
+.kotlin/
+RecipeBook-bugreport.zip
+recipe-dependency-report.txt
+app/release/*.apk
